@@ -140,9 +140,6 @@ JournalComponent->RestoreState(MySaveGame->SavedJournalStates);
 4. **Validation**: The system logs errors if the DataTable is missing. Always check your Output Log.
 5. **Batching**: Use `DiscoverEntriesBatch` when giving the player multiple notes at once (e.g., Quest completion) to avoid UI flickering.
 
-## License
-
-Copyright Epic Games, Inc. All Rights Reserved.
 
 ---
 ---
@@ -289,7 +286,3 @@ JournalComponent->RestoreState(MySaveGame->SavedJournalStates);
 3. **GameplayTags**: İçerikleri belirli UI sekmeleri için kolayca filtrelemek adına hiyerarşik etiketler kullanın (örn. `Journal.Region1.Notes`).
 4. **Doğrulama (Validation)**: DataTable eksikse sistem hata logları basar. Output Log'u mutlaka kontrol edin.
 5. **Toplu İşlem**: Oyuncuya aynı anda birden fazla not verirken (örn. Görev tamamlama) UI titremesini önlemek için `DiscoverEntriesBatch` kullanın.
-
-## Lisans
-
-Copyright Epic Games, Inc. All Rights Reserved.
